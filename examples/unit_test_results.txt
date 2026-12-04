@@ -1,0 +1,25 @@
+test_abstention_without_api (test_rag.RagTests.test_abstention_without_api) ... ok
+test_bad_query (test_rag.RagTests.test_bad_query) ... ok
+test_bilingual (test_rag.RagTests.test_bilingual) ... ok
+test_corpus (test_rag.RagTests.test_corpus) ... ok
+test_dense_mock (test_rag.RagTests.test_dense_mock) ... ok
+test_duplicate_source (test_rag.RagTests.test_duplicate_source) ... ok
+test_fabricated_url (test_rag.RagTests.test_fabricated_url) ... ok
+test_invalid_citation (test_rag.RagTests.test_invalid_citation) ... ok
+test_invalid_empty_citation (test_rag.RagTests.test_invalid_empty_citation) ... ok
+test_invalid_insufficient (test_rag.RagTests.test_invalid_insufficient) ... ok
+test_local_chunking (test_rag.RagTests.test_local_chunking) ... ok
+test_mock_generation (test_rag.RagTests.test_mock_generation) ... ok
+test_no_api (test_rag.RagTests.test_no_api) ... ok
+test_no_match (test_rag.RagTests.test_no_match) ... ok
+test_prompt_context (test_rag.RagTests.test_prompt_context) ... ok
+test_retrieval (test_rag.RagTests.test_retrieval) ... ok
+test_retry (test_rag.RagTests.test_retry) ... ok
+test_retry_limit (test_rag.RagTests.test_retry_limit) ... ok
+test_unique_chunk_ids (test_rag.RagTests.test_unique_chunk_ids) ... ok
+test_valid_answer (test_rag.RagTests.test_valid_answer) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.008s
+
+OK

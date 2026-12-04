@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+local_sources/*
+!local_sources/.gitkeep
+*.log
+.vscode/
+.idea/
